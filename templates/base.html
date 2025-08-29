@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>{% block title %}enfekte.co · MVP{% endblock %}</title>
+  <!-- Tailwind (CDN) — hızlı prototip için -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-slate-50 text-slate-900">
+  <header class="sticky top-0 z-50 bg-white/80 backdrop-blur border-b">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center gap-3">
+      <div class="font-bold">enfekte<span class="text-emerald-600">.co</span> · MVP</div>
+      <a href="/" class="ml-auto text-sm text-slate-600 hover:text-slate-900">Ana Sayfa</a>
+      <a href="/health" class="text-sm text-slate-600 hover:text-slate-900">Health</a>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-8">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="border-t py-6">
+    <div class="max-w-6xl mx-auto px-4 text-xs text-slate-500">
+      © 2025 enfekte.co — Adım 0 iskelet
+    </div>
+  </footer>
+</body>
+</html>

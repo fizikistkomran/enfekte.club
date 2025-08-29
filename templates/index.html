@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}enfekte.co · Hoş geldin{% endblock %}
+{% block content %}
+  <div class="grid md:grid-cols-2 gap-6">
+    <section class="bg-white rounded-2xl p-6 shadow-sm">
+      <h1 class="text-2xl font-semibold mb-2">Merhaba! 👋</h1>
+      <p class="text-slate-600">
+        Bu proje, İTÜ kulüpleri için yoklama + sosyal ağ + icebreaking platformunun
+        <strong>Adım 0</strong> iskeletidir. Buradan, Adım 1’de LinkedIn OAuth ve EDU doğrulama
+        akışını ekleyip; Adım 3’te QR yoklamaya geçeceğiz.
+      </p>
+      <ul class="mt-4 list-disc pl-6 text-slate-700 space-y-1">
+        <li><code>/health</code> endpoint’i <em>{ ok: true }</em> döner.</li>
+        <li>Gizli bilgiler <code>.env</code> dosyasından okunur.</li>
+        <li>Docker ile tek komutta ayağa kalkar.</li>
+      </ul>
+    </section>
+
+    <section class="bg-white rounded-2xl p-6 shadow-sm">
+      <h2 class="text-xl font-semibold mb-2">Sonraki adımlar</h2>
+      <ol class="list-decimal pl-6 space-y-1 text-slate-700">
+        <li>LinkedIn ile giriş (OAuth) ve EDU e-posta doğrulaması</li>
+        <li>Kulüp oluşturma ve üyelik</li>
+        <li>Etkinlik + QR yoklama</li>
+        <li>Topluluk ağı (node/edge) ve “tanıyorum” akışı</li>
+        <li>Icebreaking: “Have you met X?”</li>
+      </ol>
+    </section>
+  </div>
+{% endblock %}
